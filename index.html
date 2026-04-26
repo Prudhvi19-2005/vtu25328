@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CraveBite | Premium Food Delivery</title>
+    <meta name="description" content="Order your favorite meals from top restaurants with CraveBite.">
+    <!-- Google Fonts: Outfit -->
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="index.css">
+</head>
+<body>
+    <!-- Navbar -->
+    <nav class="navbar" id="navbar">
+        <div class="nav-container">
+            <a href="#" class="logo">
+                <span class="logo-icon">🍔</span> CraveBite
+            </a>
+            <ul class="nav-links">
+                <li><a href="#" id="nav-home" class="active">Restaurants</a></li>
+                <li><a href="#" id="nav-orders">Past Orders</a></li>
+                <li>
+                    <button class="cart-btn" id="cart-toggle">
+                        🛒 Cart <span class="cart-count" id="cart-count">0</span>
+                    </button>
+                </li>
+            </ul>
+        </div>
+    </nav>
+
+    <!-- Main Content -->
+    <main class="container">
+        
+        <!-- View: Restaurants (Home) -->
+        <section id="view-restaurants" class="view active-view">
+            <header class="hero">
+                <h1>Delicious Food, Delivered Fast.</h1>
+                <p>Discover top-rated restaurants and order your favorite meals right to your doorstep.</p>
+            </header>
+            <div class="restaurants-grid" id="restaurants-container">
+                <!-- Rendered via JS -->
+            </div>
+        </section>
+
+        <!-- View: Menu (Specific Restaurant) -->
+        <section id="view-menu" class="view hidden-view">
+            <button class="back-btn" id="back-to-restaurants">← Back to Restaurants</button>
+            <div class="restaurant-header" id="restaurant-info">
+                <!-- Rendered via JS -->
+            </div>
+            <div class="menu-grid" id="menu-container">
+                <!-- Rendered via JS -->
+            </div>
+        </section>
+
+        <!-- View: Past Orders -->
+        <section id="view-orders" class="view hidden-view">
+            <header class="section-header">
+                <h2>Your Regular Orders</h2>
+                <p>Track your current cravings and view your past delivery history.</p>
+            </header>
+            <div class="orders-list" id="orders-container">
+                <!-- Rendered via JS -->
+            </div>
+        </section>
+
+    </main>
+
+    <!-- Cart Sidebar / Modal -->
+    <aside class="cart-sidebar hidden" id="cart-sidebar">
+        <div class="cart-header">
+            <h3>Your Order</h3>
+            <button class="close-btn" id="cart-close">✖</button>
+        </div>
+        <div class="cart-items" id="cart-items">
+            <!-- Rendered via JS -->
+        </div>
+        <div class="cart-footer">
+            <div class="cart-totals">
+                <span>Total:</span>
+                <span id="cart-total">$0.00</span>
+            </div>
+            <button class="checkout-btn" id="checkout-btn" disabled>Place Order</button>
+        </div>
+    </aside>
+    
+    <!-- Overlay for cart -->
+    <div class="overlay hidden" id="overlay"></div>
+
+    <script src="app.js"></script>
+</body>
+</html>
